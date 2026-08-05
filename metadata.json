@@ -1,0 +1,6 @@
+{
+  "name": "College ERP System",
+  "description": "Full-featured College ERP System with IBM Cloud App ID authentication, Student Dashboard, Attendance, Marks, Fees, Timetable, Notices, and Marksheet generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

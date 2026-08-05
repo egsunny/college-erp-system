@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@college.edu.in",
+    "rollNo": "24102329",
+    "branch": "Computer Science & Engineering",
+    "semester": "4th Semester",
+    "academicYear": "2025-2026",
+    "phone": "+91 98765 43210",
+    "attendancePercentage": 92,
+    "cgpa": 8.5,
+    "totalCredits": 88,
+    "feeStatus": "Paid",
+    "pendingFeeAmount": 0,
+    "batch": "2023-2027"
+  }
+]
