@@ -1,20 +1,123 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🎓 College ERP System
 
-# Run and deploy your AI Studio app
+A modern and secure College ERP System developed to simplify and automate college management using IBM Cloud App ID.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/6479ee0a-e397-462f-a2bb-315e17b1487e
+## 📖 Overview
 
-## Run Locally
+The College ERP System is a web-based application that provides a centralized platform for managing students, faculty, and administrators. It reduces manual work and improves efficiency by digitizing important college operations.
 
-**Prerequisites:**  Node.js
+---
 
+## ✨ Features
 
-1. Install dependencies:
-   `npm install`
-2. Copy `.env.example` to `.env` and enter your IBM Cloud App ID web-application credentials. In the App ID console, register `http://localhost:3000/api/auth/callback` (or your deployed callback URL) under **Manage Authentications > Authentication Settings > Web redirect URIs**.
-3. Run the app:
-   `npm run dev`
+- 🔐 Secure Login with IBM Cloud App ID
+- 👨‍🎓 Student Dashboard
+- 👨‍💼 Admin Dashboard
+- 📅 Attendance Management
+- 📝 Marks & CGPA Management
+- 💰 Fee Management
+- 📢 Notice Board
+- 👤 User Profile Management
+- 📱 Responsive User Interface
+
+---
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- Express.js
+- IBM Cloud App ID
+- Git & GitHub
+
+---
+
+## 🎯 Project Objectives
+
+- Digitize college management processes
+- Improve security using IBM Cloud App ID
+- Reduce paperwork and manual errors
+- Provide a centralized platform for students and administrators
+- Improve communication between college and students
+
+---
+
+## 🚀 Installation
+
+### Clone the repository
+
+```bash
+git clone https://github.com/egsunny/college-erp-system.git
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the project
+
+```bash
+npm start
+```
+
+Open your browser and visit:
+
+```
+http://localhost:3000
+```
+
+---
+
+## 📂 Project Structure
+
+```
+college-erp-system/
+│── public/
+│── views/
+│── routes/
+│── package.json
+│── server.js
+│── README.md
+```
+
+---
+
+## 🔒 Security
+
+This project uses **IBM Cloud App ID** for secure authentication and authorization, ensuring only authorized users can access the system.
+
+---
+
+## 📈 Future Enhancements
+
+- Online Fee Payment
+- AI Chatbot Support
+- Email Notifications
+- Student Performance Analytics
+- Mobile Application
+
+---
+
+## 👨‍💻 Developed By
+
+**Sunny**
+
+B.Tech CSE Student
+
+---
+
+## ⭐ Support
+
+If you like this project, please ⭐ Star this repository on GitHub.
+
+---
+
+## 📄 License
+
+This project is developed for educational and learning purposes.
